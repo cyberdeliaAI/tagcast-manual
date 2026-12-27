@@ -66,5 +66,5 @@ apply these style preferences. Keep its historical labels and provenance intact.
    does not authorize publication. Builds and CI do not rewrite prose.
 
 Selected principles are adapted from the maintainer-supplied *Humanize Text*,
-version 1.2, by Wilfred Helmig. The professional tone and technical-preservation
+version 1.2, by Cyberdelia. The professional tone and technical-preservation
 rules above govern their use in Tagcast documentation.

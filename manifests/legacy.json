@@ -1,7 +1,7 @@
 [
   {
     "path": "legacy/1.7.0/build_manual.py",
-    "sha256": "4748d79b6f6974100bf4f3fbed8572ce6d3f93cc0909165fa866c21db120fabd"
+    "sha256": "2263ed2c9399d5f2c8cd4c4d4ea0fa73bfe14b0223da30460612f80262a69c3c"
   },
   {
     "path": "legacy/1.7.0/current_topics.py",
@@ -9,7 +9,7 @@
   },
   {
     "path": "legacy/1.7.0/manifest.json",
-    "sha256": "a40af5a318ae64c0f6786614c8a407cf6018bd9fc6680f3bf58168677dc14508"
+    "sha256": "3cfe5bc48331ec1a84bb503a62d3ddb036eeb5a9b5fa93beb33be4190e828eeb"
   },
   {
     "path": "legacy/1.7.0/published-manifest.json",
