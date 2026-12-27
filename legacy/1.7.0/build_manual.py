@@ -12,7 +12,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.utils import ImageReader
 
-ROOT=Path('/Users/cyberdelia/Documents/GitHub/tagcast/.worktrees/manual-1.7.0')
+ROOT=Path('/path/to/tagcast/.worktrees/manual-1.7.0')
 WORKSPACE=ROOT.parents[1]
 TMP=WORKSPACE/'tmp/pdfs/manual-1.7.0'
 OUT=WORKSPACE/'output/pdf/Tagcast-1.7.0-User-Manual.pdf'
